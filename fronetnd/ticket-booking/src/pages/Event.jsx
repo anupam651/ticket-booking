@@ -52,7 +52,7 @@ function Events() {
   return (
     <div className="max-w-7xl mx-auto p-8">
       <h1 className="text-4xl font-bold mb-8">
-        Upcoming Events on next week
+        Upcoming Events
       </h1>
 
       <div className="grid md:grid-cols-3 gap-6">
